@@ -1,0 +1,50 @@
+header {
+    text-align: center;
+    border: solid 0.3125rem;
+    padding: 1.25rem;
+    background-color: antiquewhite;
+    margin-bottom: 1.25rem;
+
+}
+
+header:hover {
+    cursor: progress;
+}
+
+body {
+    background-image: linear-gradient(to right, rgb(231, 185, 102), rgb(118, 118, 236));
+}
+
+article {
+    margin: 1.25rem 0 1.25rem 0;
+}
+
+section {
+    border: solid 0.3125rem;
+    box-shadow: -0.3125rem 0.3125rem 0.3125rem black;
+
+}
+
+.sombra {
+    background-color: antiquewhite;
+    box-shadow: -0.3125rem -0.3125rem 0.3125rem green, 0.3125rem 0.3125rem 0.4375rem pink;
+    background-image: linear-gradient(to right, green, red)
+}
+
+.sombra:hover {
+    cursor: crosshair;
+}
+
+.radial {
+    background-image: radial-gradient(orange 70%, white);
+
+    h2 {
+
+        text-shadow: 0.125rem 0.125rem 0.25rem blue;
+
+    }
+}
+
+.radial:hover {
+    cursor: url('./fotos/cursores/cursor.cur'), auto
+}

@@ -1,0 +1,59 @@
+table {
+    background-image:
+        linear-gradient(to top,
+            rgba(0, 221, 255, 0.51), rgb(91, 54, 54));
+    border-collapse: collapse;
+    border: 0.1875rem solid black;
+    margin: auto;
+    width: 70%;
+    margin-top: 3.125rem;
+    caption-side: bottom;
+}
+
+caption {
+    margin: 0.625rem;
+}
+
+img {
+    width: 25%;
+    height: 25%;
+}
+
+th {
+    background-color: black;
+    color: white;
+    padding: 0.625rem;
+    text-transform: uppercase;
+}
+
+tr {
+    width: 10%;
+    height: 10%;
+}
+
+td {
+    font-size: 1.875rem;
+    text-align: center;
+    padding: 0.625rem;
+    width: 25%;
+    height: 25%;
+}
+
+tr,
+th,
+td {
+    border: solid 0.25rem black;
+}
+
+.nada {
+    background-color: white;
+    border-top: solid 0.25rem white;
+    border-left: solid 0.25rem white;
+    border-right: solid 0.25rem black;
+    border-bottom: solid 0.25rem black;
+}
+
+.top {
+    background-color: black;
+    color: white;
+}

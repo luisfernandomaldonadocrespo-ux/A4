@@ -1,0 +1,49 @@
+* {
+    box-sizing: border-box;
+}
+
+header,
+footer {
+    background-color: rgb(66, 141, 221);
+    border-style: solid;
+    border-radius: 1.25rem;
+    padding: 0.3125rem;
+    text-align: center;
+}
+
+#fantasma {
+    width: 25rem;
+    height: 25rem;
+
+}
+
+#patricio {
+    width: 50rem;
+    height: 31.25rem;
+    margin-top: 1.875rem;
+    margin-left: 10%;
+}
+
+#esponja {
+    width: 50rem;
+    height: 31.25rem;
+    margin-top: 1.875rem;
+    margin-bottom: 1.875rem;
+}
+
+video,
+audio {
+    padding-top: 1.25rem;
+    width: 80%;
+    margin: auto;
+    display: block;
+}
+
+iframe {
+    margin-left: 20%;
+    margin-bottom: 1.875rem;
+}
+
+audio {
+    padding: 3.125rem;
+}

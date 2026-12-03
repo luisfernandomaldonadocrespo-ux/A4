@@ -1,0 +1,109 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 1.25rem;
+    color: #333;
+}
+
+.form-container {
+    max-width: 50rem;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border: 0.125rem solid #d1d9e1;
+    border-radius: 0.75rem;
+    padding: 1.5625rem;
+    box-shadow: 0 0.25rem 0.75rem rgb(0, 0, 0);
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+/* Grupos temáticos con fieldset */
+.incidencia-fieldset {
+    border: 0.125rem solid #85bb65;
+    border-radius: 0.625rem;
+    padding: 1.25rem;
+    background-color: #f0f8f5;
+    margin-bottom: 1.25rem;
+}
+
+.incidencia-fieldset legend {
+    color: #2d6a4f;
+    font-weight: bold;
+    font-size: 1.1em;
+    padding: 0 0.625rem;
+    border-bottom: 0.125rem solid #85bb65;
+    padding-bottom: 0.3125rem;
+}
+
+/* Labels */
+.incidencia-fieldset label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #2d6a4f;
+}
+
+/* Inputs y selects */
+.incidencia-fieldset input,
+.incidencia-fieldset select,
+.incidencia-fieldset textarea {
+    width: 100%;
+    padding: 0.625rem;
+    margin-bottom: 0.9375rem;
+    border: 0.0625rem solid #c5d6c0;
+    border-radius: 0.5rem;
+    box-sizing: border-box;
+    font-size: 1em;
+    transition: border-color 0.3s;
+}
+
+.incidencia-fieldset input:focus,
+.incidencia-fieldset select:focus,
+.incidencia-fieldset textarea:focus {
+    border-color: #2d6a4f;
+    outline: none;
+}
+
+/* Textarea resize */
+.incidencia-fieldset textarea {
+    resize: vertical;
+    min-height: 7.5rem;
+}
+
+/* Buttons container con flex */
+.button-container {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.9375rem;
+    margin-top: 1.25rem;
+}
+
+.incidencia-button {
+    padding: 0.625rem 1.25rem;
+    border: none;
+    border-radius: 0.5rem;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-family: inherit;
+}
+
+.incidencia-button--submit {
+    background-color: #2d6a4f;
+    color: #ffffff;
+}
+
+.incidencia-button--submit:hover {
+    background-color: #275a41;
+}
+
+.incidencia-button--reset {
+    background-color: #e0e0e0;
+    color: #555;
+}
+
+.incidencia-button--reset:hover {
+    background-color: #d0d0d0;
+}

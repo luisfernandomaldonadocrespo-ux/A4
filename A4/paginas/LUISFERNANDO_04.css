@@ -1,0 +1,9 @@
+#galeria {
+    display: flex;
+    padding: 1.25rem;
+}
+
+img {
+    width: 30%;
+    margin: 1.875rem;
+}

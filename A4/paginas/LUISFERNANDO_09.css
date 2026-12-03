@@ -1,0 +1,22 @@
+/*plantilla htm5 y css3*/
+h2 {
+    text-align: center;
+}
+
+header {
+    background-color: rgb(66, 123, 123);
+    text-align: center;
+    padding: 1.25rem;
+}
+
+section {
+    width: 33%;
+    float: left;
+}
+
+footer {
+    background-color: rgb(66, 123, 123);
+    text-align: center;
+    padding: 1.25rem;
+    clear: both;
+}

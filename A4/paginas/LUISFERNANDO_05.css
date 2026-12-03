@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: auto;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    padding: 1.25rem;
+}
+
+.linea-negra {
+    background-color: #555555;
+    color: black;
+    padding-left: 1.875rem;
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+    border: black 0.125rem solid;
+}
+
+.contenedor {
+    display: flex;
+    padding: 1.25rem 0;
+}
+
+.bola_azul,
+.bola_amarilla,
+.bola_roja {
+    border-radius: 50%;
+    text-align: center;
+    padding: 5.3125rem;
+}
+
+.bola_azul {
+    background-color: blue;
+    color: black;
+}
+
+.bola_amarilla {
+    background-color: #FFF176;
+    color: black;
+}
+
+.bola_roja {
+    background-color: red;
+    color: black;
+}
+
+.linea-verde {
+    background-color: #00FF7F;
+    color: black;
+    padding-left: 1.875rem;
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+    border: black 0.125rem solid;
+    clear: both;
+}

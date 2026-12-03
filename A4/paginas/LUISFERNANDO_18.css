@@ -1,0 +1,101 @@
+html {
+   scroll-behavior: smooth;
+}
+
+body {
+
+   margin: auto;
+   font-size: 1.5em;
+   background-color: antiquewhite;
+
+}
+
+header,
+footer {
+   background-color: chocolate;
+   text-align: center;
+   width: 90%;
+   margin: auto;
+}
+
+main {
+   width: 80%;
+   margin: auto;
+}
+
+nav {
+   margin: 1.25rem 0 0 0;
+   background-color: black;
+   text-align: center;
+
+
+   a {
+      color: white;
+      text-decoration: none;
+      margin: 1.875rem;
+
+   }
+
+   a:hover {
+      background-color: white;
+      color: black;
+   }
+}
+
+section {
+   transition: 0.4s;
+   animation: aparecer 2s;
+   background-color: rgb(240, 212, 178);
+}
+
+
+section:hover {
+   box-shadow: 0 0.3125rem 1.25rem gray;
+   opacity: 0.6;
+}
+
+
+/* Menú fijo al desplazarse */
+nav {
+
+   top: 0;
+   z-index: 1000;
+}
+
+
+@keyframes aparecer {
+   from {
+      opacity: 0;
+      transform: scale(1.2)
+   }
+
+   to {
+      opacity: 1;
+      transform: scale(1);
+   }
+}
+
+
+section:target {
+   animation: aparecer 2s ease;
+}
+
+
+@keyframes revelarScroll {
+   from {
+      opacity: 0;
+      transform: translateY(5rem) scale(0.5);
+   }
+
+   to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+   }
+}
+
+
+section {
+   animation: revelarScroll linear both;
+   animation-timeline: view();
+   animation-range: entry 0% entry 100%;
+}
