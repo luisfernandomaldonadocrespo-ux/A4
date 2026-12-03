@@ -1,0 +1,46 @@
+header{
+    text-align: center;
+    border: solid 5px;
+    padding: 20px;
+    background-color: antiquewhite;
+    margin-bottom:20px ;
+
+}
+header:hover{
+    cursor: progress;
+}
+body{
+    background-image: linear-gradient(to right,rgb(231, 185, 102),rgb(118, 118, 236));
+}
+
+article{
+    margin: 20px 0px 20px 0px;
+}
+section{
+    border: solid 5px; 
+    box-shadow: -5px 5px 5px black;
+
+}
+
+.sombra{
+    background-color: antiquewhite;
+    box-shadow: -5px -5px 5px green, 5px 5px 7px pink;
+   background-image: linear-gradient(to right,green,red )
+
+
+}
+.sombra:hover{
+    cursor: crosshair;
+}
+
+.radial{
+background-image: radial-gradient(orange 70%, white);
+h2{
+   
+text-shadow: 2px 2px 4px blue;
+
+}
+}
+.radial:hover{
+    cursor: url('./fotos/cursores/cursor.cur'), auto
+}

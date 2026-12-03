@@ -1,0 +1,14 @@
+/*COLORES PARA PARRAFOS
+*/
+p{
+        color: aqua; background-color:coral; border-radius: 10px;
+    
+    }
+
+/*colores para titulo
+*/
+h1{
+    border:solid ;border-radius: 10px; border-color:black 20px ; color: rgb(0, 0, 0); background-color: blueviolet;border-bottom: 10px;;
+}
+
+image {background-color: darkgray; border-radius: 10px; border-color: aqua;}

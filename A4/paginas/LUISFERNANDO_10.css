@@ -1,0 +1,44 @@
+*{
+    box-sizing: border-box;
+}
+
+header, footer {
+    background-color: rgb(66, 141, 221);
+    border-style: solid;
+    border-radius: 20px;
+    padding: 5px;
+    text-align: center;
+}
+
+#fantasma{
+ width: 400px;
+ height: 400px;
+  
+}
+
+#patricio{
+ width: 800px;
+ height: 500px;
+ margin-top: 30px;
+ margin-left: 10%; 
+}
+
+#esponja{
+     width: 800px;
+ height: 500px;
+ margin-top: 30px;
+ margin-bottom: 30px;
+}
+video, audio {
+padding-top: 20px;
+width: 80%;
+margin: auto;
+display: block;
+}
+iframe{
+    margin-left: 20%;
+    margin-bottom: 30px;
+}
+ audio{
+    padding: 50px;
+ }
